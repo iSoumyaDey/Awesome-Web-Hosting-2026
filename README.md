@@ -58,6 +58,7 @@
 | **[AWS Amplify](https://aws.amazon.com/amplify/)** | ✅ **1000 Build Mins** | Free tier, then usage | Pay-as-you-go | AWS ecosystem apps |
 | **[DigitalOcean App Platform](https://www.digitalocean.com/products/app-platform)** | ✅ **3 Static Sites** | 1 GB/mo transfer | $5+/mo | Simple, reliable, scalable |
 | **[Tiiny.host](https://tiiny.host)** | ✅ **Unlimited** | Zip upload, instant deploy | Free | Quick static deployments |
+| **[PreviewShip](https://previewship.com)** | ✅ **1 Project + 24h Guest** | 15 MB/upload, 5 deploys/day, 3-day retention | $8.10/mo | Instant HTML/Markdown/PDF & static builds (CLI + MCP) |
 
 </div>
 <br>
