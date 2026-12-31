@@ -80,12 +80,13 @@
 | **[Glitch](https://glitch.com/)** | ✅ **1000 Hrs/mo** | Sleeps after 5m idle | Best for fun/quick prototypes | ✅ No |
 | **[PythonAnywhere](https://www.pythonanywhere.com/)** | ✅ **1 Web App** | N/A (limited access) | Beginner Django/Flask hosting | ✅ No |
 | **[IBM Cloud](https://cloud.ibm.com/)** | ✅ **Lite Plan** | No expiry | 256MB Cloud Foundry App | ✅ No |
+| **[Fly.io](https://fly.io/)** | ✅ **$5 Usage/mo** | No sleep | Up to 3 VMs, deploy any Docker image | ❌ No |
 | **[Railway](https://railway.app/)** | ✅ **$5 Credit (Trial)** | Usage-based | Simple UX, good for testing | ✅ No |
 | **[Hostim.dev](https://hostim.dev/)** | ⏱️ **5-day App Trial** | No sleep | Docker apps + always-free managed DBs | ✅ Yes |
 
 </div>
 
-> ⚠️ **2026 Update:** Railway and Fly.io now run on trial/usage-based models. They are great for testing but no longer true “always free” platforms.
+> ⚠️ **2026 Update:** Railway and Fly.io now run on usage-based models. Fly.io includes $5 of usage every month with a card on file.
 
 <br>
 
